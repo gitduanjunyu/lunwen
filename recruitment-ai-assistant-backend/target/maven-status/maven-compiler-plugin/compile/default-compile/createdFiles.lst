@@ -1,0 +1,15 @@
+com\example\recruitment\service\ResumeParser.class
+com\example\recruitment\controller\MatchResultController.class
+com\example\recruitment\controller\ResumeController.class
+com\example\recruitment\repository\ResumeRepository.class
+com\example\recruitment\model\Resume.class
+com\example\recruitment\repository\MatchResultRepository.class
+com\example\recruitment\Application.class
+com\example\recruitment\model\WorkExperience.class
+com\example\recruitment\model\BasicInfo.class
+com\example\recruitment\model\Skill.class
+com\example\recruitment\model\MatchResult.class
+com\example\recruitment\service\ResumeService.class
+com\example\recruitment\controller\TemplateController.class
+com\example\recruitment\service\MatchResultService.class
+com\example\recruitment\model\Education.class

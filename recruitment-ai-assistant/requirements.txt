@@ -1,0 +1,25 @@
+# 依赖包列表
+
+# 文档解析库
+PyPDF2==3.0.1
+python-docx==1.0.1
+pdfplumber==0.10.3
+PyMuPDF==1.24.10  # 用于处理复杂排版的PDF
+
+# 数据处理库
+pandas==2.2.2
+numpy==1.26.4
+
+# 文本处理库
+nltk==3.8.1
+jieba==0.42.1
+
+# Web界面库
+streamlit==1.35.0
+streamlit-option-menu==0.3.12
+
+# 网络请求库
+requests==2.31.0
+
+# 其他工具
+python-dotenv==1.0.0
